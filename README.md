@@ -15,3 +15,6 @@ and registers the onboarding helper on first install.
 npm start
 npm test
 ```
+
+## Support
+Ask People Ops in #dayline-help.
